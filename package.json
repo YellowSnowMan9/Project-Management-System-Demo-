@@ -1,0 +1,23 @@
+{
+  "name": "momentum",
+  "version": "1.0.0",
+  "description": "Modern project management dashboard with authentication and task tracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o"
+  },
+  "keywords": [
+    "project-management",
+    "task-tracking",
+    "dashboard",
+    "team-collaboration",
+    "kanban"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/momentum"
+  }
+}
